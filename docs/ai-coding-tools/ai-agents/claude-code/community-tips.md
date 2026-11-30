@@ -15,6 +15,7 @@ This page collects community-created Claude Code tutorials, workflow ideas, reco
 - [Claude Code How-To Guide](https://luongnv.com/claude-howto/index.html) - Visual, example-driven learning path with tutorials and copy-ready templates for Claude Code features
 - [Claude Code in Practice](https://github.com/hamzafarooq/claude-code-starter) - Hands-on course and starter kit with templates, skills, commands, and demo applications
 - [Claude Certified Architect Study Resources](https://github.com/hamzafarooq/claude-certified-architect) - Community study materials for the Claude Certified Architect: Foundations certification, including a practice exam, cheat sheets, and sample questions
+- [Animated app workflow](https://x.com/PrajwalTomar_/status/2120495445114020311) - X post by Prajwal Tomar
 - [Claude Code: Everything You Need to Know](https://github.com/wesammustafa/Claude-Code-Everything-You-Need-to-Know) - In-depth community handbook covering setup, prompting, skills, hooks, subagents, agent teams, MCP, and reusable project configurations
 
 ## Resource Collections
