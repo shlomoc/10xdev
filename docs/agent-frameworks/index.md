@@ -30,6 +30,12 @@ A modern framework for building AI agents with TypeScript, built-in integrations
 
 * #### [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) OpenAI PDF guide to designing and building AI agents in practice
 
+* #### [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) Anthropic guide to curating context and managing it over long-running agent tasks
+
+* #### [Building effective agents](https://www.anthropic.com/research/building-effective-agents) Anthropic guide to choosing between workflows and agents and composing common design patterns
+
+* #### [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) Anthropic guide to designing automated evaluations for agents that use tools across multiple turns
+
 * #### [Graph Engineeering](https://aisuperpowers.substack.com/p/the-loop-is-over) AI Superpowers article on evolving beyond traditional agent loops
 
 * #### [Agent Framework Insights](https://x.com/0xRafy/status/2079542513317118268) 0xRafy's X post on AI agent frameworks
