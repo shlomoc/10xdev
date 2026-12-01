@@ -51,6 +51,7 @@ This page collects community-created Claude Code tutorials, workflow ideas, reco
 ## Plugins
 
 - [Useful Plugins](https://x.com/0x_rody/status/2066912769199267987) - A practical Claude Code plugin stack
+- [ClaudePluginHub Plugin Directory](https://www.claudepluginhub.com/) - Search and browse Claude Code plugins by component or technology
 
 ## Architecture
 

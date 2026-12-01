@@ -54,6 +54,7 @@ Claude Code is Anthropic's agentic coding tool. It runs in the terminal and is a
 ### Plugins
 
 - [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins) - Official guide to plugin marketplaces and installation
+- [Anthropic's plugin marketplaces](https://code.claude.com/docs/en/plugins/anthropic-marketplaces) - Compare the official and community marketplaces and learn how to browse their catalogs
 - [Create plugins](https://code.claude.com/docs/en/plugins) - Package skills, agents, hooks, and MCP servers for reuse
 - [Codex Plugin for Claude Code](https://github.com/openai/codex-plugin-cc) - Use Codex inside Claude Code for reviews and delegated tasks
 
