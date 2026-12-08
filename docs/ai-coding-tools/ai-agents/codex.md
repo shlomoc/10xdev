@@ -7,6 +7,7 @@
 ## Start Here
 
 - [OpenAI Developers](https://developers.openai.com/codex/) - Codex Developers Hub
+- [Codex Developer Documentation](https://learn.chatgpt.com/docs/developers) - Official ChatGPT Learn guides for Codex workflows, automation, and integrations
 - [ChatGPT Quickstart](https://learn.chatgpt.com/docs/quickstart) - Official guide to getting started with ChatGPT
 - [Getting Started with Codex](https://www.youtube.com/watch?v=px7XlbYgk7I) - OpenAI Youtube video
 - [Codex Use Cases](https://developers.openai.com/codex/use-cases) - Official OpenAI examples for using Codex across common workflows

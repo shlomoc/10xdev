@@ -6,5 +6,5 @@
 
 ## Related Products
 
-- [Antigravity](../ai-agents/antigravity.md) Google's coding agent replacing Gemini CLI on June 18, 2026
+- [Antigravity](../ai-agents/antigravity.md) Google's coding agent
 - [Jules doc](https://jules.google/docs) Google’s autonomous coding agent that works with GitHub

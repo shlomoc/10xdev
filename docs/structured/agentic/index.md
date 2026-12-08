@@ -25,6 +25,15 @@ You can run the shared stage prompts directly with Claude Code or Codex, includi
 * [Ruflo](https://github.com/ruvnet/claude-flow) - An agent orchestration platform for Claude
 * [ruvnet-brain](https://isovision.ai/ruvnet-brain/) - An independent explainer for the RuvNet ecosystem
 
+## Harness Engineering
+
+An agent harness is the software and configuration around a model that lets it read files, run tools, and keep track of its work. In a coding workflow, harness engineering means shaping that setup so the agent can find project context, work within clear boundaries, and verify its changes.
+
+Start with a common failure in your workflow. If the agent keeps missing a required check, document the exact command in your project instructions, make sure it runs in the agent’s development environment, and add it to CI if every change needs to pass it.
+
+* [Harness engineering with Codex](https://openai.com/index/harness-engineering/) - OpenAI’s case study on giving Codex access to repository documentation, application logs, and automated checks.
+* [The Anatomy of an Agent Harness](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness) - LangChain’s guide to harness components such as tool execution, persistent state, and sandboxes.
+
 ## Steps
 
 ### 1. Run your agentic flow in a separate environment 
