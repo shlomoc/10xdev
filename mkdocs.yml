@@ -160,7 +160,7 @@ nav:
       - Base44: ai-coding-tools/cloud-ai-ides/base44.md
       - CreateAnything: ai-coding-tools/cloud-ai-ides/createanything.md
     - Model-Flexible AI Tools:
-      - Cursor AI: ai-coding-tools/model-flexible-ai-tools/cursor.md
+      - Grok Build: ai-coding-tools/model-flexible-ai-tools/cursor.md
       - Devin: ai-coding-tools/model-flexible-ai-tools/devin.md
       - Kiro: ai-coding-tools/model-flexible-ai-tools/kiro.md
       - GitHub Copilot: ai-coding-tools/model-flexible-ai-tools/github.md

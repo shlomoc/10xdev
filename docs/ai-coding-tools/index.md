@@ -1,6 +1,6 @@
 ---
 title: AI Coding Tools - Development Tools Guide
-description: Comprehensive guide to AI coding tools including Claude Code, Cursor, Cline, and more. Compare cloud AI IDEs, AI agents, model-flexible AI tools, and open source coding agents for development.
+description: Comprehensive guide to AI coding tools including Claude Code, Grok Build, Cline, and more. Compare cloud AI IDEs, AI agents, model-flexible AI tools, and open source coding agents for development.
 ---
 
 # AI Coding Tools
@@ -33,7 +33,7 @@ Use the category pages to reflect on your needs:
 
 - Want fast MVP prototyping and hosted app workflows? → Cloud AI IDEs (Lovable, Bolt.new, Replit, Google AI Studio)
 - Want agentic coding from the terminal or delegated task workflows? → AI Agents & CLI Tools (Claude Code, OpenAI Codex, Google Antigravity)
-- Want an AI-native editor with model choice? → Model-Flexible AI Tools (Cursor, Devin, Kiro)
+- Want an AI-native editor with model choice? → Model-Flexible AI Tools (Grok Build, Devin, Kiro)
 - Want open source or bring-your-own-model workflows? → Open Source Coding Agents (Cline, OpenCode)
 
 ## Level up by using multiple tools

@@ -1,28 +1,29 @@
-# **Cursor AI**
+# Grok Build
 
-Cursor started as a VS Code fork. It has expanded into a desktop app and CLI.
+[Cursor became Grok Build](https://grok.com/news/cursor-is-now-grok-build) on November 30, 2026. Grok Build includes the desktop editor, cloud agents, and a terminal interface. It supports third-party models.
 
 ## Overview
 
-[Cursor Desktop App](https://www.cursor.com/): AI-first code editor designed to help you code faster
-
-- [Cursor Tutorials](https://cursor.com/learn)
-- [Cursor Workshops](https://cursor.com/workshops)
-- [Cursor Blog](https://cursor.com/blog)
+- [Grok Build product page](https://grok.com/product/build) — Overview and desktop download.
+- [Learn Grok Build](https://docs.grok.com/build/agents-window/learn) — Tutorials on coding with agents.
+- [Grok Workshops](https://grok.com/resources/workshops) — Live workshops and recordings, including Grok Build sessions.
+- [Grok Build changelog](https://grok.com/product/build/changelog) — Release notes for the desktop app and CLI.
 
 ## Documentation
 
-- [Documentation](https://docs.cursor.com/)
-- [Official Community](https://forum.cursor.com/)
+- [Grok Build documentation](https://docs.grok.com/build) — Desktop, terminal, and cloud agent guides.
+- [Working with agents](https://docs.grok.com/build/agents-window/learn/working-with-agents) — Strategies for prompting and reviewing changes.
+- [Grok Build project rules](https://docs.grok.com/build/agents-window/rules) — How to give agents persistent project instructions.
 
-## Cursor CLI
+## Grok Build CLI
 
-- [Cursor CLI](https://cursor.com/en/cli)
-- [Documentation for CLI](https://docs.cursor.com/en/cli/using)
-- [Agent best practices]( https://cursor.com/blog/agent-best-practices)
+- [Terminal UI overview](https://docs.grok.com/build/overview) — Installation and getting started with the `grok` command.
+- [CLI reference](https://docs.grok.com/build/cli/reference) — Commands and options for interactive and scripted use.
 
 ## Community Resources
-- [Cursor Rules and Resources](https://cursor.directory/)
-- [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules)
-- [Cursor Plugins](https://github.com/cursor/plugins): Official repository for Cursor plugins
-- [SDLC Starter Prompts](https://github.com/chrisdunlopnz/cursor-starter) - GitHub repository of starter prompts for software development
+
+- [Official Grok community forum](https://forum.cursor.com/) — Discussions, support, and announcements.
+- [Grok Build Directory](https://grok-build.directory/) — Community plugins, skills, rules, and MCP servers.
+- [Official Grok Build plugins repository](https://github.com/cursor/plugins) — Plugin specifications and examples.
+- [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) — Community examples written for the legacy `.cursorrules` format.
+- [SDLC Starter Prompts](https://github.com/chrisdunlopnz/cursor-starter) — Community prompts for software development, originally written for Cursor.
