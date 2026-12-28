@@ -28,6 +28,7 @@ Claude Code is Anthropic's agentic coding tool. It runs in the terminal and is a
 - [How Claude Code works in large codebases](https://claude.com/blog/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start) - Official guidance for adopting Claude Code in large repositories
 - [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) - Official prompt engineering guidance
 - [How Boris Uses Claude Code](https://howborisusesclaudecode.com/) - Boris Cherny's collection of Claude Code practices and workflows
+- [How I use Claude Code today](https://x.com/bcherny/status/2135821781680509089) - Boris Cherny's X thread on how his workflow changed over the past year
 
 ## Extending Claude Code
 

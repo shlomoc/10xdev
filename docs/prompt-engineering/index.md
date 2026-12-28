@@ -8,10 +8,11 @@ See also [Tools, Skills & MCP](../resources/tools/index.md) for related AI devel
 
 ## Articles
 
-* [The Rise of Context Engineering](https://blog.langchain.com/the-rise-of-context-engineering/)
+* [The New Skill in AI is Not Prompting, It's Context Engineering](https://www.philschmid.de/context-engineering/)
 
 ## Tutorials
 
+* [How to be more ambitious: A tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/) Felix Rieseberg shows how to use Claude to work faster, tackle harder problems, explore topics in depth, and try unfamiliar tasks
 * [10 basic concepts for AI engineer](https://x.com/ihtesham2005/status/2024392667992641940) Ihtesham on X
 * [Prompt Engineering Guide](https://www.forwardfuture.ai/p/humanity-s-last-prompt-engineering-guide-built-for-the-gpt-5-era) by Matthew Berman and Nick Wentz
 * [Google Prompt Engineering White Paper](https://drive.google.com/file/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)

@@ -25,6 +25,7 @@ This page collects community-created Claude Code tutorials, workflow ideas, reco
 
 ## Prompting And Context
 
+- [Claude Opus 5.6 Prompting Guide](https://movez.substack.com/p/claude-opus-56-how-to-get-101-of) - Movez explains how to choose an effort level and use subagents to review Claude's work
 - [The new rules of context engineering for Claude 5 models](https://x.com/trq212/status/2080710971228918066) - Guidance on simplifying system prompts, skills, and `CLAUDE.md` files for newer Claude models
 - [Tips on how to talk to Claude](https://x.com/itsolelehmann/status/2045578185950040390) - How communication style can affect Claude's work
 

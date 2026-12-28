@@ -23,6 +23,7 @@ The core framework for composing modular LLM applications and agent workflows
 - [LangChain Products and Concepts](https://docs.langchain.com/oss/python/concepts/products) Official overview of the LangChain product landscape
 - [Langchain Academy](https://academy.langchain.com/collections) All courses from Langchain Academy
 - [LangChain/LangGraph blog](https://blog.langchain.com/) Official blog
+- [The Agent Development Lifecycle (ADLC)](https://www.langchain.com/blog/the-agent-development-lifecycle) Harrison Chase explains how to build, test, deploy, and monitor agents, then use production feedback to improve the next release
 - [LangChain GitHub Organization](https://github.com/langchain-ai) Official GitHub organization
 - [Chat LangChain](https://chat.langchain.com/) Official LangChain chatbot for docs and product questions
 - [The Complete Beginner's Guide to LangChain](https://x.com/Meer_AIIT/status/2020900863699509353) X article
